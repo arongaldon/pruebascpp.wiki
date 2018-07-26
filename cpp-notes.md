@@ -117,17 +117,17 @@ A static method in a singleton class returns an object of a chosen type. The cla
  
 ## Smart pointers
 Mediante una clase de composición se puede encapsular un puntero de modo que al finalizar el ámbito del objeto se llama al destructor automáticamente, donde se realizar el delete del puntero.
-std::auto_ptr
+### std::auto_ptr
 Es la forma más simple de smart pointer, pero está en desuso por sus riesgos.
-std:unique_ptr
+### std:unique_ptr
 Para gestionar un objeto que no será compartido con otras clases. Sólo se usa desde la clase que lo creó.
-std:shared_ptr
+### std:shared_ptr
 Para gestionar un único objeto apuntado por diversos shared_ptr. Se mantiene un contador de dichos Smart pointers que apuntan al objeto en un momento dado.
-Nested classes
+## Nested classes
 Las clases anidadas son declaradas como miembros de otra clase. De este modo ocultamos clases que no deben usarse en ningún otro lugar que no sea dentro de la clase contenedora.
 Muchas veces es lo que se usa con tipos definidos por el usuario (struct) o enumerados (enum).
 Si la clase anidada tiene acceso public, podríamos referenciarla externamente mediante doble accesor: ClaseA::ClaseB.
-Warnings and errors
+## Warnings and errors
 •	‘member’ will be initialized after: the initialization in the constructor should follow the same order as the declaration of members in the class.
 
 
