@@ -61,7 +61,7 @@ Casting explícito mediante paréntesis (). Se recomienda no usarlo por no compr
 ### static_cast y static_pointer_cast
 Casting explícito de C++ que se comprueba en tiempo de compilación.
 ``static_cast<<tipo>>(<valor>)
-En ATLAS se puede ver su uso en las asignaciones durante la declaración de punteros:
+Por ejemplo, se puede usar en asignaciones durante la declaración de punteros:
 <tipo> *<nombre> = static_pointer_cast<<tipo>>(<valor>);
 Hacerlo al modo tradicional de C hace saltar un aviso al ejecutar ae_check.
 ### dynamic_cast
@@ -105,8 +105,7 @@ Un método público static devolverá el puntero del objeto.
 Los constructores de la clase serán declarados privados, de modo que nadie podrá crear instancias adicionales.
 
 ### Adapter or wrapper
-En ATLAS, se usa una clase Adapter que hereda de un interfaz Uw genérico que en teoría serviría para TCL, PYTHON…
-Dicha clase requiere en su constructor un puntero al objeto adaptee, de modo que modificamos y combinamos su comportamiento con la interfaz sin afectar a la clase de dicho objeto.
+Se usa una clase Adapter que hereda de un interfaz genérico. Dicha clase requiere en su constructor un puntero al objeto adaptee, de modo que modificamos y combinamos su comportamiento con la interfaz sin afectar a la clase de dicho objeto.
 De este modo, nuestras clases pueden funcionar con la consola TCL.
  
 ### Observer
