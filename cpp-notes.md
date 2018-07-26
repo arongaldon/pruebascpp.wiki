@@ -1,42 +1,42 @@
 ## explicit
 This key work before a method declaration avoids an automatic conversion of arguments from unexpected types.
 
-##mutable
+## mutable
 Attribute that can be modified inside a constant method or object.
 
-##Constant method
+## Constant method
 A constant method has a const after the arguments closing parenthesis. This means that none of the class attributes is modified in the definition, except mutable attributes.
 
-##std::map
+## std::map
 Hash table. The member first returns the key, and second returns the value.
 With an iterator variable we can access to each of the elements:
 std::map<std::string, tipo>::iterator
-In ATLAS, maps are usually used to store the content read from a XML file.
+For example, maps can be used to store the content read from a XML file.
 
-#Type alias, alias template
+## Type alias, alias template
 As always, typedef is available to create types.
 From C++11, exists alias. It allows templates and in some cases, simplifies the code.
-asserts
+## asserts
 Preprocessing macros that verify a condition. When it is false, a descriptive message is shown and the execution is finished.
 This is useful for debugging and detecting errors in execution time.
-assert
-#include <cassert>
-…
-#ifndef NDEBUG
-assert(<cond> && “<obs>”);
-#endif
+### assert
+``#include <cassert>
+``…
+``#ifndef NDEBUG
+``assert(<cond> && “<obs>”);
+``#endif
 When this is false and we are in debug mode, we will obtain:
 Assertion failed: <cond> && “<obs>”, <fich>.cpp, line <lin>
-static_assert
+### static_assert
 Hace la comprobación en tiempo de compilación. La condición debe ser evaluable en ese momento:
-static_assert(<cond>, “<obs>”);
-assert_removable
-In ATLAS, this assert is removed in opt compilation.
-assert_non_removable
-In ATLAS, this assert is used in any mode of compilation.
-report_error
+``static_assert(<cond>, “<obs>”);
+### assert_removable
+This assert is removed in opt compilation.
+### assert_non_removable
+This assert is used in any mode of compilation.
+### report_error
 ¿Para sacar errores por consola?
-Casting
+## Casting
 Promoción integral (widen),
 Conversión de int a long. Nunca hay pérdida de información.
 Promoción de coma flotante
