@@ -1,15 +1,24 @@
 ## explicit
 
-_Keyword since C++11_
-
 Avoids **implicit conversions** of the arguments of a constructor or conversion function.
 
+_Keyword since C++11_
+
 [explicit in cppreference](https://en.cppreference.com/w/cpp/language/explicit)
+
+[explicit en geeksforgeeks](https://www.geeksforgeeks.org/g-fact-93)
 
 [explicit in learncpp](https://www.learncpp.com/cpp-tutorial/9-13-converting-constructors-explicit-and-delete)
 
 ## mutable
+
 Attribute that can be modified inside a constant method or object.
+
+_Keyword_
+
+[mutable in cppreference](https://en.cppreference.com/w/cpp/language/cv)
+
+[mutable in geeksforgeeks](https://www.geeksforgeeks.org/c-mutable-keyword)
 
 ## Constant method
 A constant method has a const after the arguments closing parenthesis. This means that none of the class attributes is modified in the definition, except mutable attributes.
