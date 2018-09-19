@@ -6,6 +6,8 @@ Avoids **implicit conversions** of the arguments of a constructor or conversion 
 
 [explicit in cppreference](https://en.cppreference.com/w/cpp/language/explicit)
 
+[explicit in learncpp](https://www.learncpp.com/cpp-tutorial/9-13-converting-constructors-explicit-and-delete)
+
 ## mutable
 Attribute that can be modified inside a constant method or object.
 
