@@ -1,5 +1,10 @@
 ## explicit
-This key work before a method declaration avoids an automatic conversion of arguments from unexpected types.
+
+_Keyword since C++11_
+
+Avoids **implicit conversions** of the arguments of a constructor or conversion function.
+
+[explicit in cppreference](https://en.cppreference.com/w/cpp/language/explicit)
 
 ## mutable
 Attribute that can be modified inside a constant method or object.
