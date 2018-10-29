@@ -83,9 +83,9 @@ Hacerlo al modo tradicional de C hace saltar un aviso al ejecutar ae_check.
 ### dynamic_cast
 Used for **downcasting**: convert a pointer from a base class to a derived class explicitly and securely. If the base pointer was not pointing to a derived object, this will return a NULL value.
 
-``Derived *pDeri = dynamic_cast<Derived*>(pBase);
+`Derived *pDeri = dynamic_cast<Derived*>(pBase);`
 
-``If ( pDeri != NULL ) …
+`If ( pDeri != NULL ) …`
 
 [dynamic_cast in cppreference](https://en.cppreference.com/w/cpp/language/dynamic_cast)
 
