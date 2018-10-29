@@ -81,9 +81,14 @@ Por ejemplo, se puede usar en asignaciones durante la declaración de punteros:
 <tipo> *<nombre> = static_pointer_cast<<tipo>>(<valor>);
 Hacerlo al modo tradicional de C hace saltar un aviso al ejecutar ae_check.
 ### dynamic_cast
-Convert a pointer from a base class to a derived class: downcasting. If the base pointer was not pointing to a derived object, this will return a NULL value.
+Used for **downcasting**: convert a pointer from a base class to a derived class. If the base pointer was not pointing to a derived object, this will return a NULL value.
 ``Derived *pDeri = dynamic_cast<Derived*>(pBase);
 ``If ( pDeri != NULL ) …
+
+[dynamic_cast in cppreference](https://en.cppreference.com/w/cpp/language/dynamic_cast)
+
+[dynamic_cast in learncpp](https://www.learncpp.com/cpp-tutorial/12-9-dynamic-casting)
+
 ### reinterpret_cast
 Only changes the type of the pointer.
 ## Herencia
