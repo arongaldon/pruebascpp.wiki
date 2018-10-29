@@ -157,4 +157,13 @@ Si la clase anidada tiene acceso public, podríamos referenciarla externamente m
 ## Warnings and errors
 •	‘member’ will be initialized after: the initialization in the constructor should follow the same order as the declaration of members in the class.
 
+## std::variant
+
+class template to make a type safe union.
+
+_In the std library since C++17_
+
+[variant in cppreference](https://en.cppreference.com/w/cpp/utility/variant)
+
+[variant in isocpp](https://isocpp.org/blog/2018/06/everything-you-need-to-know-about-stdvariant-from-cpp17)
 
