@@ -84,6 +84,7 @@ Hacerlo al modo tradicional de C hace saltar un aviso al ejecutar ae_check.
 Used for **downcasting**: convert a pointer from a base class to a derived class explicitly and securely. If the base pointer was not pointing to a derived object, this will return a NULL value.
 
 ``Derived *pDeri = dynamic_cast<Derived*>(pBase);
+
 ``If ( pDeri != NULL ) …
 
 [dynamic_cast in cppreference](https://en.cppreference.com/w/cpp/language/dynamic_cast)
@@ -92,6 +93,11 @@ Used for **downcasting**: convert a pointer from a base class to a derived class
 
 ### reinterpret_cast
 Only changes the type of the pointer.
+
+[reinterpret_cast in cppreference](https://en.cppreference.com/w/cpp/language/reinterpret_cast)
+
+[reinterpret_cast in geeksforgeeks](https://www.geeksforgeeks.org/reinterpret_cast-in-c-type-casting-operators)
+
 ## Herencia
 Si no se indica nada, la herencia predeterminada es private, la cual bloquea el acceso a cualquier miembro de la clase base.
 Sin embargo, la herencia más comunmente usada es la public, que sólo da acceso a los métodos public y protected de la clase base.
