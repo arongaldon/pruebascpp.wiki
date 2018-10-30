@@ -162,9 +162,8 @@ Para gestionar un objeto que no será compartido con otras clases. Sólo se usa 
 ## std:shared_ptr
 Para gestionar un único objeto apuntado por diversos shared_ptr. Se mantiene un contador de dichos Smart pointers que apuntan al objeto en un momento dado.
 # Nested classes
-Las clases anidadas son declaradas como miembros de otra clase. De este modo ocultamos clases que no deben usarse en ningún otro lugar que no sea dentro de la clase contenedora.
-Muchas veces es lo que se usa con tipos definidos por el usuario (struct) o enumerados (enum).
-Si la clase anidada tiene acceso public, podríamos referenciarla externamente mediante doble accesor: ClaseA::ClaseB.
+A class declaration located inside the declaration of other class. In this way, we could hide a class that is not going to be used outside de container class. This is usually used with `struct`, `union` or `enum`.
+if the nested class has public access, we could use it from outside with a double accesor: ClaseA::ClaseB.
 # Warnings and errors
 •	‘member’ will be initialized after: the initialization in the constructor should follow the same order as the declaration of members in the class.
 
@@ -173,12 +172,15 @@ Si la clase anidada tiene acceso public, podríamos referenciarla externamente m
 class template to make a type safe union.
 
 _In the std library since C++17_
-a
+
 [variant in cppreference](https://en.cppreference.com/w/cpp/utility/variant)
 
 [variant in Bartek's coding blog](https://www.bfilipek.com/2018/06/variant.html)
+
 # Good practices
+
 ## Don't do nested if when there is a unique aim
+
 For example, in this exercise:
 
 [arongaldongines's solution to Leap in the C++ Track](https://exercism.io/tracks/cpp/exercises/leap/solutions/69dcc000506444398f5e90faac5498d2)
