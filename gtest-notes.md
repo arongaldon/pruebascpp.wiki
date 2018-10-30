@@ -20,4 +20,4 @@ It is possible to configure the CMake project to automatically download the Goog
 
 I did an example: [baseball example CMakeLists.txt](https://github.com/arongaldon/pruebascpp/blob/master/baseball/CMakeLists.txt)
 
-More info in [cmake-gtest](https://crascit.com/2015/07/25/cmake-gtest/)
+More info in [Building GoogleTest and GoogleMock directly in a CMake project](https://crascit.com/2015/07/25/cmake-gtest/)
