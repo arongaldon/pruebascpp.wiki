@@ -188,5 +188,7 @@ For example, in this exercise:
 
 It would better for the reader using a single if, because there is only one objective with that nested if:
 
-`if (year % 4 == 0 &&
-`   (year % 100 != 0 || year % 400 == 0))
+```
+if (year % 4 == 0 &&
+   (year % 100 != 0 || year % 400 == 0))
+```
