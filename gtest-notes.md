@@ -2,12 +2,12 @@ This is a brief manual where I am collecting my knowledge about unit testing wit
 
 # GTest in Visual Studio Code
 
-Install Visual Studio Code with these extensions:
+1. Install Visual Studio Code with these extensions:
 
 * C/C++
 * CMake
 * GoogleTest Adapter
 
-Open the folder of the project to test.
+2. Open the folder of the project to test.
 
-Add configuration to debug the tests, setting the path of the GTest executable in the property "program".
+3. Add configuration to debug the tests, setting the path of the GTest executable in the property "program".
