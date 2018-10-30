@@ -4,9 +4,9 @@ This is a brief manual where I am collecting my knowledge about unit testing wit
 
 1. Install Visual Studio Code with these extensions:
 
-* C/C++
-* CMake
-* GoogleTest Adapter
+  * C/C++
+  * CMake
+  * GoogleTest Adapter
 
 2. Open the folder of the project to test.
 
