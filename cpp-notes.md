@@ -180,13 +180,13 @@ _In the std library since C++17_
 
 # Good practices
 
-## Don't do nested ifs when there is a unique aim
+## Don't do nested if when there is a unique aim
 
 For example, in this exercise:
 
 [arongaldongines's solution to Leap in the C++ Track](https://exercism.io/tracks/cpp/exercises/leap/solutions/69dcc000506444398f5e90faac5498d2)
 
-It would better for the reader using a single if, because there is only one objective with that nested if:
+Because there is only one interesting path to reach or not, avoid having purposeless paths in this way:
 
 ```
 if (year % 4 == 0 &&
