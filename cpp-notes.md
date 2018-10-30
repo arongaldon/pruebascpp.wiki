@@ -173,15 +173,12 @@ Si la clase anidada tiene acceso public, podríamos referenciarla externamente m
 class template to make a type safe union.
 
 _In the std library since C++17_
-
+a
 [variant in cppreference](https://en.cppreference.com/w/cpp/utility/variant)
 
 [variant in Bartek's coding blog](https://www.bfilipek.com/2018/06/variant.html)
-
 # Good practices
-
 ## Don't do nested if when there is a unique aim
-
 For example, in this exercise:
 
 [arongaldongines's solution to Leap in the C++ Track](https://exercism.io/tracks/cpp/exercises/leap/solutions/69dcc000506444398f5e90faac5498d2)
