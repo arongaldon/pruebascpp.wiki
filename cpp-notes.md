@@ -20,8 +20,15 @@ _Keyword_
 
 [mutable in geeksforgeeks](https://www.geeksforgeeks.org/c-mutable-keyword)
 
-## Constant method
+## const member functions
 A constant method has a const after the arguments closing parenthesis. This means that none of the class attributes is modified in the definition, except mutable attributes.
+
+[const member functions in cppreference](https://en.cppreference.com/w/cpp/language/member_functions#const-.2C_volatile-.2C_and_ref-qualified_member_functions)
+
+[const member functions in geeksforgeeks](https://www.geeksforgeeks.org/const-member-functions-c)
+
+[const member funcionts in learncpp](https://www.learncpp.com/cpp-tutorial/810-const-class-objects-and-member-functions)
+
 
 ## std::map
 Hash table. The member first returns the key, and second returns the value.
@@ -165,5 +172,5 @@ _In the std library since C++17_
 
 [variant in cppreference](https://en.cppreference.com/w/cpp/utility/variant)
 
-[variant in isocpp](https://isocpp.org/blog/2018/06/everything-you-need-to-know-about-stdvariant-from-cpp17)
+[variant in Bartek's coding blog](https://www.bfilipek.com/2018/06/variant.html)
 
