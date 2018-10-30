@@ -1,0 +1,1 @@
+This is a brief manual where I am collecting my knowledges about CMake and Makefile.
