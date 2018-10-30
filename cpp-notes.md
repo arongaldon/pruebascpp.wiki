@@ -1,6 +1,6 @@
-This is a list of briefly described concepts of C++ language.
+This is a list of briefly described concepts from C++ language.
 
-Each of the has a short description, the standard version since the concept exists and some links to more detailed and accurate information.
+Each of them has a short description, the standard version since the concept exists and some links to more detailed and accurate information.
 
 ## explicit
 
