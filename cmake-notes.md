@@ -1,1 +1,1 @@
-This is a brief manual where I am collecting my knowledges about CMake and Makefile.
+This is a brief manual where I am collecting my knowledge about CMake and Makefile.
