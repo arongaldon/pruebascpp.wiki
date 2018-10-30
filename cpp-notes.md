@@ -1,3 +1,7 @@
+This is a list of briefly described concepts of C++ language.
+
+Each of the has a short description, the standard version since the concept exists and some links to more detailed and accurate information.
+
 ## explicit
 
 Avoids **implicit conversions** of the arguments of a constructor or conversion function.
@@ -21,7 +25,7 @@ _Keyword_
 [mutable in geeksforgeeks](https://www.geeksforgeeks.org/c-mutable-keyword)
 
 ## const member functions
-A constant method has a const after the arguments closing parenthesis. This means that none of the class attributes is modified in the definition, except mutable attributes.
+A constant method has a `const` after the arguments closing parenthesis. This means that none of the class attributes is modified in the definition, except `mutable` attributes.
 
 [const member functions in cppreference](https://en.cppreference.com/w/cpp/language/member_functions#const-.2C_volatile-.2C_and_ref-qualified_member_functions)
 
