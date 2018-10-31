@@ -32,13 +32,13 @@ A test case is normally testing a single class in a single file.
 
 2. At least, we have to include:
 
-```
+```cpp
 #include "gtest/gtest.h"
 ```
 
 3. One or more *fixtures* class are usually present to have sample data prepared for some tests:
 
-```
+```cpp
 class FixtureGtest: public ::testing::Test
 {
     protected:
@@ -57,7 +57,7 @@ class FixtureGtest: public ::testing::Test
 
 4. One or more tests, than can use a fixture, must be defined in way:
 
-```
+```cpp
 TEST_F(FixtureGtest, WhenAction_ThenResult)
 {
 
