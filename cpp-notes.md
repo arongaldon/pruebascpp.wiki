@@ -47,11 +47,15 @@ From C++11, exists alias. It allows templates and in some cases, simplifies the 
 Preprocessing macros that verify a condition. When it is false, a descriptive message is shown and the execution is finished.
 This is useful for debugging and detecting errors in execution time.
 # assert
-``#include <cassert>
-``…
-``#ifndef NDEBUG
-``assert(<cond> && “<obs>”);
-``#endif
+```cpp
+#include <cassert>
+
+#ifndef NDEBUG
+
+assert(<cond> && “<obs>”);
+
+#endif
+```
 When this is false and we are in debug mode, we will obtain:
 Assertion failed: <cond> && “<obs>”, <fich>.cpp, line <lin>
 # static_assert
@@ -187,7 +191,7 @@ For example, in this exercise:
 
 Because there is only one interesting path to reach or not, avoid having purposeless paths in this way:
 
-```
+```cpp
 if (year % 4 == 0 &&
    (year % 100 != 0 || year % 400 == 0))
 ```
