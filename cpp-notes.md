@@ -31,7 +31,7 @@ A constant method has a `const` after the arguments closing parenthesis. This me
 
 [const member functions in geeksforgeeks](https://www.geeksforgeeks.org/const-member-functions-c)
 
-[const member funcionts in learncpp](https://www.learncpp.com/cpp-tutorial/810-const-class-objects-and-member-functions)
+[const member functions in learncpp](https://www.learncpp.com/cpp-tutorial/810-const-class-objects-and-member-functions)
 
 
 # std::map
