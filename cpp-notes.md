@@ -58,9 +58,23 @@ assert(<cond> && “<obs>”);
 ```
 When this is false and we are in debug mode, we will obtain:
 Assertion failed: <cond> && “<obs>”, <fich>.cpp, line <lin>
+
 # static_assert
-Hace la comprobación en tiempo de compilación. La condición debe ser evaluable en ese momento:
-``static_assert(<cond>, “<obs>”);
+
+Compilation time check.
+
+_Keyword since C++11_
+
+```
+static_assert(<condition>, “<error message>”);
+```
+
+[static_assert in cppreference](https://en.cppreference.com/w/cpp/language/static_assert)
+
+[static_assert in geeksforgeeks](https://www.geeksforgeeks.org/understanding-static_assert-c-11)
+
+[static_assert in learncpp](https://www.learncpp.com/cpp-tutorial/7-12a-assert-and-static_assert)
+
 ## assert_removable
 This assert is removed in opt compilation.
 ## assert_non_removable
