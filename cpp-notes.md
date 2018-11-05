@@ -46,7 +46,7 @@ From C++11, exists alias. It allows templates and in some cases, simplifies the 
 # asserts
 Preprocessing macros that verify a condition. When it is false, a descriptive message is shown and the execution is finished.
 This is useful for debugging and detecting errors in execution time.
-# assert
+## assert
 ```cpp
 #include <cassert>
 
@@ -59,7 +59,7 @@ assert(<cond> && “<obs>”);
 When this is false and we are in debug mode, we will obtain:
 Assertion failed: <cond> && “<obs>”, <fich>.cpp, line <lin>
 
-# static_assert
+## static_assert
 
 Compilation time check.
 
