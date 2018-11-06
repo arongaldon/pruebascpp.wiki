@@ -101,14 +101,26 @@ En el resto de casos, se prioriza así para evitar pérdidas:
 8.	unsigned int
 9.	int
 Ante la duda, usar typeid() para que nos diga qué tipo acabará prevaleciendo en la operación.
+
 ## Casting estilo C
 Casting explícito mediante paréntesis (). Se recomienda no usarlo por no comprobarse en tiempo de compilación.
-## static_cast y static_pointer_cast
-Casting explícito de C++ que se comprueba en tiempo de compilación.
-``static_cast<<tipo>>(<valor>)
-Por ejemplo, se puede usar en asignaciones durante la declaración de punteros:
-<tipo> *<nombre> = static_pointer_cast<<tipo>>(<valor>);
-Hacerlo al modo tradicional de C hace saltar un aviso al ejecutar ae_check.
+
+## static_cast and static_pointer_cast
+Explicit casting checked at build time.
+
+_Keyword since C++11_
+
+```
+static_cast<<type>>(<value>)
+```
+For example, we can use the assignment during a pointers declaration:
+```
+<type> *<name> = static_pointer_cast<<type>>(<value>);
+```
+[static_cast in learncpp](https://www.learncpp.com/cpp-tutorial/4-4a-explicit-type-conversion-casting)
+[static_cast in cppreference](https://en.cppreference.com/w/cpp/language/static_cast)
+[static_cast in geeksforgeeks](https://www.geeksforgeeks.org/static_cast-in-c-type-casting-operators)
+
 ## dynamic_cast
 Used for **downcasting**: convert a pointer from a base class to a derived class explicitly and securely. If the base pointer was not pointing to a derived object, this will return a NULL value.
 
