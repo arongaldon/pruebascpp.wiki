@@ -2,6 +2,50 @@ This is a list of briefly described concepts from C++ language.
 
 Each of them has a short description, the standard version since the concept exists and some links to more detailed and accurate information.
 
+# Table of contents
+- [Table of contents](#table-of-contents)
+- [explicit](#explicit)
+- [mutable](#mutable)
+- [const member functions](#const-member-functions)
+- [std::map](#stdmap)
+- [Type alias, alias template](#type-alias-alias-template)
+- [asserts](#asserts)
+    - [assert](#assert)
+    - [static_assert](#staticassert)
+    - [assert_removable](#assertremovable)
+    - [assert_non_removable](#assertnonremovable)
+    - [report_error](#reporterror)
+- [Casting](#casting)
+    - [Promoción integral (widen),](#promoci%C3%B3n-integral-widen)
+    - [Promoción de coma flotante](#promoci%C3%B3n-de-coma-flotante)
+    - [Conversión numérica](#conversi%C3%B3n-num%C3%A9rica)
+    - [Expresiones aritméticas](#expresiones-aritm%C3%A9ticas)
+    - [Casting estilo C](#casting-estilo-c)
+    - [static_cast and static_pointer_cast](#staticcast-and-staticpointercast)
+    - [dynamic_cast](#dynamiccast)
+    - [reinterpret_cast](#reinterpretcast)
+- [Herencia](#herencia)
+- [Funciones virtuales y polimorfismo](#funciones-virtuales-y-polimorfismo)
+    - [override](#override)
+- [Funciones libres en C++](#funciones-libres-en-c)
+- [Declaración forward](#declaraci%C3%B3n-forward)
+- [Clases abstractas y métodos virtuales](#clases-abstractas-y-m%C3%A9todos-virtuales)
+- [Interface (pure abstract class)](#interface-pure-abstract-class)
+- [Patrones](#patrones)
+    - [Singleton](#singleton)
+    - [Adapter or wrapper](#adapter-or-wrapper)
+    - [Observer](#observer)
+    - [Factory and Product Method, Virtual Constructor](#factory-and-product-method-virtual-constructor)
+- [Smart pointers](#smart-pointers)
+    - [std::auto_ptr](#stdautoptr)
+    - [std:unique_ptr](#stduniqueptr)
+    - [std:shared_ptr](#stdsharedptr)
+- [Nested classes](#nested-classes)
+- [Warnings and errors](#warnings-and-errors)
+- [std::variant](#stdvariant)
+- [Good practices](#good-practices)
+    - [Don't do nested if when there is a unique aim](#dont-do-nested-if-when-there-is-a-unique-aim)
+
 # explicit
 
 Avoids **implicit conversions** of the arguments of a constructor or conversion function.
@@ -65,7 +109,7 @@ Compilation time check.
 
 _Keyword since C++11_
 
-```
+```cpp
 static_assert(<condition>, “<error message>”);
 ```
 
@@ -110,11 +154,11 @@ Explicit casting checked at build time.
 
 _Keyword since C++11_
 
-```
+```cpp
 static_cast<<type>>(<value>)
 ```
 For example, we can use the assignment during a pointers declaration:
-```
+```cpp
 <type> *<name> = static_pointer_cast<<type>>(<value>);
 ```
 [static_cast in learncpp](https://www.learncpp.com/cpp-tutorial/4-4a-explicit-type-conversion-casting)
@@ -123,11 +167,14 @@ For example, we can use the assignment during a pointers declaration:
 
 ## dynamic_cast
 Used for **downcasting**: convert a pointer from a base class to a derived class explicitly and securely. If the base pointer was not pointing to a derived object, this will return a NULL value.
+```cpp
+Derived *pDeri = dynamic_cast<Derived*>(pBase);
 
-`Derived *pDeri = dynamic_cast<Derived*>(pBase);`
-
-`If ( pDeri != NULL ) …`
-
+If ( pDeri ) // != nullptr
+{
+    ...
+}
+```
 [dynamic_cast in cppreference](https://en.cppreference.com/w/cpp/language/dynamic_cast)
 
 [dynamic_cast in learncpp](https://www.learncpp.com/cpp-tutorial/12-9-dynamic-casting)
