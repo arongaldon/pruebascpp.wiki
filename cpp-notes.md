@@ -16,15 +16,17 @@ Each of them has a short description, the standard version since the concept exi
     - [assert_non_removable](#assertnonremovable)
     - [report_error](#reporterror)
 - [Casting](#casting)
-    - [Promoción integral (widen),](#promoci%C3%B3n-integral-widen)
-    - [Promoción de coma flotante](#promoci%C3%B3n-de-coma-flotante)
-    - [Conversión numérica](#conversi%C3%B3n-num%C3%A9rica)
-    - [Expresiones aritméticas](#expresiones-aritm%C3%A9ticas)
-    - [Casting estilo C](#casting-estilo-c)
+    - [Integral promotion (widen)](#integral-promotion-widen)
+    - [Floating-point promotion](#floating-point-promotion)
+    - [Numeric conversion](#numeric-conversion)
+    - [Arithmetic operations](#arithmetic-operations)
+    - [C style casting](#c-style-casting)
     - [static_cast and static_pointer_cast](#staticcast-and-staticpointercast)
     - [dynamic_cast](#dynamiccast)
     - [reinterpret_cast](#reinterpretcast)
-- [Herencia](#herencia)
+- [Inheritance](#inheritance)
+    - [Access modifiers](#access-modifiers)
+    - [Kinds of inheritance](#kinds-of-inheritance)
 - [Funciones virtuales y polimorfismo](#funciones-virtuales-y-polimorfismo)
     - [override](#override)
 - [Funciones libres en C++](#funciones-libres-en-c)
@@ -59,7 +61,6 @@ _Keyword since C++11_
 [explicit in learncpp](https://www.learncpp.com/cpp-tutorial/9-13-converting-constructors-explicit-and-delete)
 
 # mutable
-
 Attribute that can be modified inside a constant method or object.
 
 _Keyword_
@@ -87,9 +88,11 @@ For example, maps can be used to store the content read from a XML file.
 # Type alias, alias template
 As always, typedef is available to create types.
 From C++11, exists alias. It allows templates and in some cases, simplifies the code.
+
 # asserts
 Preprocessing macros that verify a condition. When it is false, a descriptive message is shown and the execution is finished.
 This is useful for debugging and detecting errors in execution time.
+
 ## assert
 ```cpp
 #include <cassert>
@@ -104,7 +107,6 @@ When this is false and we are in debug mode, we will obtain:
 Assertion failed: <cond> && “<obs>”, <fich>.cpp, line <lin>
 
 ## static_assert
-
 Compilation time check.
 
 _Keyword since C++11_
@@ -121,18 +123,25 @@ static_assert(<condition>, “<error message>”);
 
 ## assert_removable
 This assert is removed in opt compilation.
+
 ## assert_non_removable
 This assert is used in any mode of compilation.
+
 ## report_error
 ¿Para sacar errores por consola?
+
 # Casting
-## Promoción integral (widen),
-Conversión de int a long. Nunca hay pérdida de información.
-## Promoción de coma flotante
-Conversión de float a double. Nunca hay pérdida de información.
-## Conversión numérica
+
+## Integral promotion (widen)
+Conversion from int to long. No information is lost.
+
+## Floating-point promotion
+Conversion from float to double. No information is lost.
+
+## Numeric conversion
 De un tipo numérico a otro distinto. Puede haber desbordamientos y pérdida de precisión en decimales.
-## Expresiones aritméticas
+
+## Arithmetic operations
 Si se opera un int con algo inferior (char, short…), se convierte a int.
 En el resto de casos, se prioriza así para evitar pérdidas:
 1. 	long double
@@ -146,7 +155,7 @@ En el resto de casos, se prioriza así para evitar pérdidas:
 9.	int
 Ante la duda, usar typeid() para que nos diga qué tipo acabará prevaleciendo en la operación.
 
-## Casting estilo C
+## C style casting
 Casting explícito mediante paréntesis (). Se recomienda no usarlo por no comprobarse en tiempo de compilación.
 
 ## static_cast and static_pointer_cast
@@ -186,35 +195,54 @@ Only changes the type of the pointer.
 
 [reinterpret_cast in geeksforgeeks](https://www.geeksforgeeks.org/reinterpret_cast-in-c-type-casting-operators)
 
-# Herencia
-Si no se indica nada, la herencia predeterminada es private, la cual bloquea el acceso a cualquier miembro de la clase base.
+# Inheritance
+
+## Access modifiers
+Used in the class declaration to configure the encapsulation of the members.
+```cpp
+public:
+private:
+protected:
+```
+In a class, the members without access modifier are treated as private.
+
+## Kinds of inheritance
 Sin embargo, la herencia más comunmente usada es la public, que sólo da acceso a los métodos public y protected de la clase base.
+
 Herencia virtual y el caso diamante
 Si dos clases base heredan de una misma clase, se crearán dos instancias de dicha clase.
 Si queremos que sólo se cree una compartida por ambas, indicar virtual en la herencia de las clases intermedias. La derivada más específica será la encargada de llamar al constructor de la base común a sus bases. La llamada al constructor base desde las intermedias será ignorada cuando se use la derivada más específica.
+
 # Funciones virtuales y polimorfismo
 Si redefinimos una función heredada, pero se referencia el objeto con un puntero del padre, se usará el método más general, el de la base, aunque la tengamos redefinida en las derivadas.
 Al declarar la función como virtual, se consigue que tanto con puntero de la base como con punteo de la derivada se use la versión más específica del método.
 Esto es el polimorfismo: podemos trabajar con punteros de clase base, pero gracias a virtual  la respuesta a una llamada (método con mismos parámetros) será diferente según la clase derivada efectiva del objeto.
+
 ## override
 Las funciones virtuales deben coincidir totalmente para hacerse efectivas. Para recibir un error cuando una función virtual no está redefiniendo a otra por este motivo, añadir en la declaración la palabra override.
 override final
 Si no queremos que nuestras derivadas redefinan más veces el método, añadir final.
+
 # Funciones libres en C++
 Los métodos públicos que podrían funcionar igual de bien aprovechando otros métodos públicos podemos declararlos como funciones libres, fuera de la declaración de la clase. El namespace será quien nos acote las funciones en el ámbito de la clase. Aunque gracias a la característica ADL de C++ no necesitaremos indicarlo:
  namespace::función(objeto);
 https://www.fluentcpp.com/2017/06/20/interface-principle-cpp/
+
 # Declaración forward
 Se usa para poder referenciar una función o clase desde otra que se declara antes que la misma. Es una declaración (como en el .h).
+
 # Clases abstractas y métodos virtuales
 Tienen algún método virtual puro. En ese momento, es imposible crear instancias de la clase directamente.
 Un método virtual normal obliga a las clases derivadas por herencia a reimplementarla, pero sigue existiendo una implementación en la clase base.
 Un método virtual puro (abstract function) no tiene implementación en la clase base. Sólo se puede usar en las derivadas. Se declara así:
 virtual tipo función() = 0;
+
 # Interface (pure abstract class)
 An interface is a class without attributes (variable members) and with every method pure virtual (abstract method). There is a virtual destructor, but using {} instead of = 0 just in the case that a delete is applied on the interface, so the derived class destructor will be called.
 Derivated classes from the interface must declare every method. If a derivated class declares one of the methods as abstract again, the whole class will become abstract again.
+
 # Patrones
+
 ## Singleton
 Crear un puntero atributo privado static que sólo hará un único new de la clase en toda la ejecución.
 Un método público static devolverá el puntero del objeto.
@@ -232,20 +260,24 @@ A static method in a singleton class returns an object of a chosen type. The cla
  
 # Smart pointers
 Mediante una clase de composición se puede encapsular un puntero de modo que al finalizar el ámbito del objeto se llama al destructor automáticamente, donde se realizar el delete del puntero.
+
 ## std::auto_ptr
 Es la forma más simple de smart pointer, pero está en desuso por sus riesgos.
+
 ## std:unique_ptr
 Para gestionar un objeto que no será compartido con otras clases. Sólo se usa desde la clase que lo creó.
+
 ## std:shared_ptr
 Para gestionar un único objeto apuntado por diversos shared_ptr. Se mantiene un contador de dichos Smart pointers que apuntan al objeto en un momento dado.
+
 # Nested classes
 A class declaration located inside the declaration of other class. In this way, we could hide a class that is not going to be used outside de container class. This is usually used with `struct`, `union` or `enum`.
 if the nested class has public access, we could use it from outside with a double accesor: ClaseA::ClaseB.
+
 # Warnings and errors
 •	‘member’ will be initialized after: the initialization in the constructor should follow the same order as the declaration of members in the class.
 
 # std::variant
-
 class template to make a type safe union.
 
 _In the std library since C++17_
