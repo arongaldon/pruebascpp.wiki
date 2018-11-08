@@ -27,6 +27,7 @@ Each of them has a short description, the standard version since the concept exi
 - [Inheritance](#inheritance)
     - [Access modifiers](#access-modifiers)
     - [Kinds of inheritance](#kinds-of-inheritance)
+    - [Hierarchy navigation](#hierarchy-navigation)
 - [Funciones virtuales y polimorfismo](#funciones-virtuales-y-polimorfismo)
     - [override](#override)
 - [Funciones libres en C++](#funciones-libres-en-c)
@@ -212,6 +213,23 @@ Sin embargo, la herencia más comunmente usada es la public, que sólo da acceso
 Herencia virtual y el caso diamante
 Si dos clases base heredan de una misma clase, se crearán dos instancias de dicha clase.
 Si queremos que sólo se cree una compartida por ambas, indicar virtual en la herencia de las clases intermedias. La derivada más específica será la encargada de llamar al constructor de la base común a sus bases. La llamada al constructor base desde las intermedias será ignorada cuando se use la derivada más específica.
+
+## Hierarchy navigation
+
+*Is Base a kind of a concrete Derived?*
+
+We can use `dynamic_cast` to answer this question because it returns `nullptr` when the type is not expected.
+
+```cpp
+if (Derived1 *derivedPtr = std::dynamic_cast<Derived *>(basePtr))
+{
+    // basePtr is a pointer to a Derived1 object
+}
+else
+{
+    // basePtr is not a pointer to a Derived1 object
+}
+```
 
 # Funciones virtuales y polimorfismo
 Si redefinimos una función heredada, pero se referencia el objeto con un puntero del padre, se usará el método más general, el de la base, aunque la tengamos redefinida en las derivadas.
