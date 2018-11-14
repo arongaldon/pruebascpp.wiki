@@ -70,6 +70,8 @@ _Keyword_
 
 [mutable in geeksforgeeks](https://www.geeksforgeeks.org/c-mutable-keyword)
 
+[mutable by Arne Mertz](https://arne-mertz.de/2017/10/mutable)
+
 # const member functions
 A constant method has a `const` after the arguments closing parenthesis. This means that none of the class attributes is modified in the definition, except `mutable` attributes.
 
@@ -79,7 +81,6 @@ A constant method has a `const` after the arguments closing parenthesis. This me
 
 [const member functions in learncpp](https://www.learncpp.com/cpp-tutorial/810-const-class-objects-and-member-functions)
 
-
 # std::map
 Hash table. The member first returns the key, and second returns the value.
 With an iterator variable we can access to each of the elements:
@@ -88,7 +89,11 @@ For example, maps can be used to store the content read from a XML file.
 
 # Type alias, alias template
 As always, typedef is available to create types.
-From C++11, exists alias. It allows templates and in some cases, simplifies the code.
+From C++11, alias exists. It allows templates and in some cases, simplifies the code.
+
+[type alias in cppreference](https://en.cppreference.com/w/cpp/language/type_alias)
+
+[type alias in learncpp](https://www.learncpp.com/cpp-tutorial/46-typedefs-and-type-aliases)
 
 # asserts
 Preprocessing macros that verify a condition. When it is false, a descriptive message is shown and the execution is finished.
