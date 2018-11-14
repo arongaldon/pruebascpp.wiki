@@ -148,18 +148,25 @@ Conversion from float to double. No information is lost.
 De un tipo numérico a otro distinto. Puede haber desbordamientos y pérdida de precisión en decimales.
 
 ## Arithmetic operations
-Si se opera un int con algo inferior (char, short…), se convierte a int.
-En el resto de casos, se prioriza así para evitar pérdidas:
-1. 	long double
-2.	double
-3.	float
-4.	unsigned long long
-5.	long long
-6.	unsigned long
-7.	long
-8.	unsigned int
-9.	int
-Ante la duda, usar typeid() para que nos diga qué tipo acabará prevaleciendo en la operación.
+The result of an operation of `int` with a lower type (`char`, `short`...) is of `int` type.
+In other cases, to avoid loss of precision, this is the priority order:
+1. 	`long double`
+2.	`double`
+3.	`float`
+4.	`unsigned long long`
+5.	`long long`
+6.	`unsigned long`
+7.	`long`
+8.	`unsigned int`
+9.	`int`
+
+`typeid()` tells us which type will prevail in any case.
+
+Because integer values are not the same depending on the architecture, there is a library `cstdint` that offers fixed width integer types.
+
+Using unsigned is rarely recommended.
+
+[typeid in geeksforgeeks](https://www.geeksforgeeks.org/type-inference-in-c-auto-and-decltype)
 
 ## C style casting
 Casting explícito mediante paréntesis (). Se recomienda no usarlo por no comprobarse en tiempo de compilación.
