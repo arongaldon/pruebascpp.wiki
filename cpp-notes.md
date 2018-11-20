@@ -12,9 +12,6 @@ Each of them has a short description, the standard version since the concept exi
 - [asserts](#asserts)
     - [assert](#assert)
     - [static_assert](#staticassert)
-    - [assert_removable](#assertremovable)
-    - [assert_non_removable](#assertnonremovable)
-    - [report_error](#reporterror)
 - [Casting](#casting)
     - [Integral promotion (widen)](#integral-promotion-widen)
     - [Floating-point promotion](#floating-point-promotion)
@@ -51,7 +48,7 @@ Each of them has a short description, the standard version since the concept exi
 
 # explicit
 
-Avoids **implicit conversions** of the arguments of a constructor or conversion function.
+Avoids **implicit conversions** of arguments in a constructor or conversion function.
 
 _Keyword since C++11_
 
@@ -62,7 +59,8 @@ _Keyword since C++11_
 [explicit in learncpp](https://www.learncpp.com/cpp-tutorial/9-13-converting-constructors-explicit-and-delete)
 
 # mutable
-Attribute that can be modified inside a constant method or object.
+
+Attribute that can be modified inside a **constant** method or object.
 
 _Keyword_
 
@@ -73,7 +71,12 @@ _Keyword_
 [mutable by Arne Mertz](https://arne-mertz.de/2017/10/mutable)
 
 # const member functions
-A constant method has a `const` after the arguments closing parenthesis. This means that none of the class attributes is modified in the definition, except `mutable` attributes.
+
+Any attribute will allow its modification, except `mutable` ones.
+
+```cpp
+type method(arguments, ...) const;
+```
 
 [const member functions in cppreference](https://en.cppreference.com/w/cpp/language/member_functions#const-.2C_volatile-.2C_and_ref-qualified_member_functions)
 
@@ -82,12 +85,14 @@ A constant method has a `const` after the arguments closing parenthesis. This me
 [const member functions in learncpp](https://www.learncpp.com/cpp-tutorial/810-const-class-objects-and-member-functions)
 
 # std::map
+
 Hash table. The member first returns the key, and second returns the value.
 With an iterator variable we can access to each of the elements:
 std::map<std::string, tipo>::iterator
 For example, maps can be used to store the content read from a XML file.
 
 # Type alias, alias template
+
 As always, typedef is available to create types.
 From C++11, alias exists. It allows templates and in some cases, simplifies the code.
 
@@ -96,10 +101,12 @@ From C++11, alias exists. It allows templates and in some cases, simplifies the 
 [type alias in learncpp](https://www.learncpp.com/cpp-tutorial/46-typedefs-and-type-aliases)
 
 # asserts
+
 Preprocessing macros that verify a condition. When it is false, a descriptive message is shown and the execution is finished.
 This is useful for debugging and detecting errors in execution time.
 
 ## assert
+
 ```cpp
 #include <cassert>
 
@@ -113,6 +120,7 @@ When this is false and we are in debug mode, we will obtain:
 Assertion failed: <cond> && “<obs>”, <fich>.cpp, line <lin>
 
 ## static_assert
+
 Compilation time check.
 
 _Keyword since C++11_
@@ -127,27 +135,22 @@ static_assert(<condition>, “<error message>”);
 
 [static_assert in learncpp](https://www.learncpp.com/cpp-tutorial/7-12a-assert-and-static_assert)
 
-## assert_removable
-This assert is removed in opt compilation.
-
-## assert_non_removable
-This assert is used in any mode of compilation.
-
-## report_error
-¿Para sacar errores por consola?
-
 # Casting
 
 ## Integral promotion (widen)
+
 Conversion from int to long. No information is lost.
 
 ## Floating-point promotion
+
 Conversion from float to double. No information is lost.
 
 ## Numeric conversion
+
 De un tipo numérico a otro distinto. Puede haber desbordamientos y pérdida de precisión en decimales.
 
 ## Arithmetic operations
+
 The result of an operation of `int` with a lower type (`char`, `short`...) is of `int` type.
 In other cases, to avoid loss of precision, this is the priority order:
 1. 	`long double`
@@ -169,9 +172,11 @@ Using unsigned is rarely recommended.
 [typeid in geeksforgeeks](https://www.geeksforgeeks.org/type-inference-in-c-auto-and-decltype)
 
 ## C style casting
+
 Casting explícito mediante paréntesis (). Se recomienda no usarlo por no comprobarse en tiempo de compilación.
 
 ## static_cast and static_pointer_cast
+
 Explicit casting checked at build time.
 
 _Keyword since C++11_
@@ -188,6 +193,7 @@ For example, we can use the assignment during a pointers declaration:
 [static_cast in geeksforgeeks](https://www.geeksforgeeks.org/static_cast-in-c-type-casting-operators)
 
 ## dynamic_cast
+
 Used for **downcasting**: convert a pointer from a base class to a derived class explicitly and securely. If the base pointer was not pointing to a derived object, this will return a NULL value.
 ```cpp
 Derived *pDeri = dynamic_cast<Derived*>(pBase);
@@ -202,6 +208,7 @@ If ( pDeri ) // != nullptr
 [dynamic_cast in learncpp](https://www.learncpp.com/cpp-tutorial/12-9-dynamic-casting)
 
 ## reinterpret_cast
+
 Only changes the type of the pointer.
 
 [reinterpret_cast in cppreference](https://en.cppreference.com/w/cpp/language/reinterpret_cast)
@@ -211,6 +218,7 @@ Only changes the type of the pointer.
 # Inheritance
 
 ## Access modifiers
+
 Used in the class declaration to configure the encapsulation of the members.
 ```cpp
 public:
@@ -220,6 +228,7 @@ protected:
 In a class, the members without access modifier are treated as private.
 
 ## Kinds of inheritance
+
 Sin embargo, la herencia más comunmente usada es la public, que sólo da acceso a los métodos public y protected de la clase base.
 
 Herencia virtual y el caso diamante
@@ -244,70 +253,89 @@ else
 ```
 
 # Funciones virtuales y polimorfismo
+
 Si redefinimos una función heredada, pero se referencia el objeto con un puntero del padre, se usará el método más general, el de la base, aunque la tengamos redefinida en las derivadas.
+
 Al declarar la función como virtual, se consigue que tanto con puntero de la base como con punteo de la derivada se use la versión más específica del método.
+
 Esto es el polimorfismo: podemos trabajar con punteros de clase base, pero gracias a virtual  la respuesta a una llamada (método con mismos parámetros) será diferente según la clase derivada efectiva del objeto.
 
 ## override
+
 Las funciones virtuales deben coincidir totalmente para hacerse efectivas. Para recibir un error cuando una función virtual no está redefiniendo a otra por este motivo, añadir en la declaración la palabra override.
 override final
 Si no queremos que nuestras derivadas redefinan más veces el método, añadir final.
 
 # Funciones libres en C++
+
 Los métodos públicos que podrían funcionar igual de bien aprovechando otros métodos públicos podemos declararlos como funciones libres, fuera de la declaración de la clase. El namespace será quien nos acote las funciones en el ámbito de la clase. Aunque gracias a la característica ADL de C++ no necesitaremos indicarlo:
  namespace::función(objeto);
 https://www.fluentcpp.com/2017/06/20/interface-principle-cpp/
 
 # Declaración forward
+
 Se usa para poder referenciar una función o clase desde otra que se declara antes que la misma. Es una declaración (como en el .h).
 
 # Clases abstractas y métodos virtuales
+
 Tienen algún método virtual puro. En ese momento, es imposible crear instancias de la clase directamente.
 Un método virtual normal obliga a las clases derivadas por herencia a reimplementarla, pero sigue existiendo una implementación en la clase base.
 Un método virtual puro (abstract function) no tiene implementación en la clase base. Sólo se puede usar en las derivadas. Se declara así:
 virtual tipo función() = 0;
 
 # Interface (pure abstract class)
+
 An interface is a class without attributes (variable members) and with every method pure virtual (abstract method). There is a virtual destructor, but using {} instead of = 0 just in the case that a delete is applied on the interface, so the derived class destructor will be called.
 Derivated classes from the interface must declare every method. If a derivated class declares one of the methods as abstract again, the whole class will become abstract again.
 
 # Patrones
 
 ## Singleton
+
 Crear un puntero atributo privado static que sólo hará un único new de la clase en toda la ejecución.
 Un método público static devolverá el puntero del objeto.
 Los constructores de la clase serán declarados privados, de modo que nadie podrá crear instancias adicionales.
 
 ## Adapter or wrapper
+
 Se usa una clase Adapter que hereda de un interfaz genérico. Dicha clase requiere en su constructor un puntero al objeto adaptee, de modo que modificamos y combinamos su comportamiento con la interfaz sin afectar a la clase de dicho objeto.
 De este modo, nuestras clases pueden funcionar con la consola TCL.
  
 ## Observer
+
 When the subject object changes its state, it notifies to its observers.
  
 ## Factory and Product Method, Virtual Constructor
+
 A static method in a singleton class returns an object of a chosen type. The class of that object inherits from the factory class.
  
 # Smart pointers
+
 Mediante una clase de composición se puede encapsular un puntero de modo que al finalizar el ámbito del objeto se llama al destructor automáticamente, donde se realizar el delete del puntero.
 
 ## std::auto_ptr
+
 Es la forma más simple de smart pointer, pero está en desuso por sus riesgos.
 
 ## std:unique_ptr
+
 Para gestionar un objeto que no será compartido con otras clases. Sólo se usa desde la clase que lo creó.
 
 ## std:shared_ptr
+
 Para gestionar un único objeto apuntado por diversos shared_ptr. Se mantiene un contador de dichos Smart pointers que apuntan al objeto en un momento dado.
 
 # Nested classes
+
 A class declaration located inside the declaration of other class. In this way, we could hide a class that is not going to be used outside de container class. This is usually used with `struct`, `union` or `enum`.
 if the nested class has public access, we could use it from outside with a double accesor: ClaseA::ClaseB.
 
 # Warnings and errors
+
 •	‘member’ will be initialized after: the initialization in the constructor should follow the same order as the declaration of members in the class.
 
 # std::variant
+
 class template to make a type safe union.
 
 _In the std library since C++17_
