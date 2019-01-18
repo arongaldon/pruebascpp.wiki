@@ -27,7 +27,7 @@ Each of them has a short description, the standard version since the concept exi
     - [Hierarchy navigation](#hierarchy-navigation)
 - [Funciones virtuales y polimorfismo](#funciones-virtuales-y-polimorfismo)
     - [override](#override)
-- [namespace]
+- [namespace](#namespace)
 - [Funciones libres en C++](#funciones-libres-en-c)
 - [Declaración forward](#declaraci%C3%B3n-forward)
 - [Clases abstractas y métodos virtuales](#clases-abstractas-y-m%C3%A9todos-virtuales)
