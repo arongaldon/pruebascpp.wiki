@@ -272,7 +272,10 @@ Si no queremos que nuestras derivadas redefinan más veces el método, añadir f
 [cplusplus - namespace](http://www.cplusplus.com/doc/tutorial/namespace)
 
 Sometimes the code looks cleaner thanks to using:
-```cpp using namespace name;
+
+```cpp
+using namespace name;
+```
 
 Don't use `using` in `.h` header files to avoid problems.
 
