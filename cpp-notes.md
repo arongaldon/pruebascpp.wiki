@@ -266,11 +266,23 @@ Las funciones virtuales deben coincidir totalmente para hacerse efectivas. Para 
 override final
 Si no queremos que nuestras derivadas redefinan más veces el método, añadir final.
 
+# namespace
+
+[cplusplus - namespace](http://www.cplusplus.com/doc/tutorial/namespace)
+
+Sometimes the code looks cleaner thanks to using:
+```cpp using namespace name;
+
+Don't use `using` in `.h` header files to avoid problems.
+
+[cplusplus - avoiding "using namespace std" in header file](http://www.cplusplus.com/forum/beginner/25538)
+
 # Funciones libres en C++
 
 Los métodos públicos que podrían funcionar igual de bien aprovechando otros métodos públicos podemos declararlos como funciones libres, fuera de la declaración de la clase. El namespace será quien nos acote las funciones en el ámbito de la clase. Aunque gracias a la característica ADL de C++ no necesitaremos indicarlo:
  namespace::función(objeto);
-https://www.fluentcpp.com/2017/06/20/interface-principle-cpp/
+
+[fluentcpp - The Interface Principle in C++](https://www.fluentcpp.com/2017/06/20/interface-principle-cpp)
 
 # Declaración forward
 
