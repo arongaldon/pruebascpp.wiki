@@ -269,7 +269,7 @@ Si no queremos que nuestras derivadas redefinan más veces el método, añadir f
 
 # namespace
 
-[cplusplus - namespace](http://www.cplusplus.com/doc/tutorial/namespace)
+[cplusplus - namespaces](http://www.cplusplus.com/doc/tutorial/namespaces)
 
 Sometimes the code looks cleaner thanks to using:
 
