@@ -148,11 +148,14 @@ Conversion from float to double. No information is lost.
 
 ## Numeric conversion
 
-De un tipo numérico a otro distinto. Puede haber desbordamientos y pérdida de precisión en decimales.
+From a numeric type to another one.
+
+There would be overflows and decimals precision loss.
 
 ## Arithmetic operations
 
 The result of an operation of `int` with a lower type (`char`, `short`...) is of `int` type.
+
 In other cases, to avoid loss of precision, this is the priority order:
 1. 	`long double`
 2.	`double`
@@ -174,7 +177,9 @@ Using unsigned is rarely recommended.
 
 ## C style casting
 
-Casting explícito mediante paréntesis (). Se recomienda no usarlo por no comprobarse en tiempo de compilación.
+Explicit casting using parentheses `(` `)`.
+
+This is not checked at compile time, so it is better not to use it.
 
 ## static_cast and static_pointer_cast
 
@@ -230,7 +235,7 @@ In a class, the members without access modifier are treated as private.
 
 ## Kinds of inheritance
 
-Sin embargo, la herencia más comunmente usada es la public, que sólo da acceso a los métodos public y protected de la clase base.
+The `public` inheritance, which is the most used, only gives access to the `public` and `protected` members of the base class.
 
 Herencia virtual y el caso diamante
 Si dos clases base heredan de una misma clase, se crearán dos instancias de dicha clase.
@@ -308,9 +313,11 @@ Derivated classes from the interface must declare every method. If a derivated c
 
 ## Singleton
 
-A pointer declared as a `private` attribute and `static` will be initialized with `new` only once.
-There is a `static` `public` method that returns the pointer to the unique object.
-Constructors are `private` to forbid the creation of additional instances.
+A pointer declared as a `private` `static` attribute is initialized once with `new`.
+
+A `public` `static` method returns the pointer to the unique object.
+
+All constructors are `private` to avoid the creation of additional instances.
 
 ## Adapter or wrapper
 
@@ -348,7 +355,7 @@ if the nested class has public access, we could use it from outside with a doubl
 
 # Warnings and errors
 
-•	‘member’ will be initialized after: the initialization in the constructor should follow the same order as the declaration of members in the class.
+* _member_ will be initialized after: the initialization in the constructor should follow the same order as the declaration of members in the class.
 
 # std::variant
 
