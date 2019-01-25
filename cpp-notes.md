@@ -348,6 +348,31 @@ Para gestionar un objeto que no será compartido con otras clases. Sólo se usa 
 
 Para gestionar un único objeto apuntado por diversos shared_ptr. Se mantiene un contador de dichos Smart pointers que apuntan al objeto en un momento dado.
 
+# Containers
+
+## Built-in array
+
+Fixed size, stored in the stack.
+
+```cpp
+type name[size];
+```
+
+## std::array
+
+Fixed size, stored in the stack. It can be directly copied and avoids pointer problems that can occur with a built-in array.
+
+```cpp
+std::array<type, size> name;
+```
+## std::vector
+
+Dynamic size, stored in the heap.
+
+## std::unordered_set and std::set
+
+## std::unordered_map and std::map
+
 # Nested classes
 
 A class declaration located inside the declaration of other class. In this way, we could hide a class that is not going to be used outside de container class. This is usually used with `struct`, `union` or `enum`.
