@@ -32,7 +32,7 @@ Each of them has a short description, the standard version since the concept exi
 - [Declaración forward](#declaraci%C3%B3n-forward)
 - [Clases abstractas y métodos virtuales](#clases-abstractas-y-m%C3%A9todos-virtuales)
 - [Interface (pure abstract class)](#interface-pure-abstract-class)
-- [Patrones](#patrones)
+- [Code patterns design](#Code-patterns-design)
     - [Singleton](#singleton)
     - [Adapter or wrapper](#adapter-or-wrapper)
     - [Observer](#observer)
@@ -304,13 +304,13 @@ virtual tipo función() = 0;
 An interface is a class without attributes (variable members) and with every method pure virtual (abstract method). There is a virtual destructor, but using {} instead of = 0 just in the case that a delete is applied on the interface, so the derived class destructor will be called.
 Derivated classes from the interface must declare every method. If a derivated class declares one of the methods as abstract again, the whole class will become abstract again.
 
-# Patrones
+# Code patterns design
 
 ## Singleton
 
-Crear un puntero atributo privado static que sólo hará un único new de la clase en toda la ejecución.
-Un método público static devolverá el puntero del objeto.
-Los constructores de la clase serán declarados privados, de modo que nadie podrá crear instancias adicionales.
+A pointer declared as a `private` attribute and `static` will be initialized with `new` only once.
+There is a `static` `public` method that returns the pointer to the unique object.
+Constructors are `private` to forbid the creation of additional instances.
 
 ## Adapter or wrapper
 
