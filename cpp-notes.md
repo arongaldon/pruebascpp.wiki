@@ -4,9 +4,12 @@ Each of them has a short description, the standard version since the concept exi
 
 # Table of contents
 - [Table of contents](#table-of-contents)
+- [Ignore unused variable warning](#ignore-unused-variable-warning)
+- [Standard predefined macros](#standard-predefined-macros)
 - [explicit](#explicit)
 - [mutable](#mutable)
 - [const member functions](#const-member-functions)
+- [constexpr specifier](#constexpr-specifier)
 - [std::map](#stdmap)
 - [Type alias, alias template](#type-alias-alias-template)
 - [asserts](#asserts)
@@ -26,12 +29,12 @@ Each of them has a short description, the standard version since the concept exi
   - [Kinds of inheritance](#kinds-of-inheritance)
     - [Virtual inheritance and the diamond case](#virtual-inheritance-and-the-diamond-case)
   - [Hierarchy navigation](#hierarchy-navigation)
-- [Funciones virtuales y polimorfismo](#funciones-virtuales-y-polimorfismo)
+- [Virtual functions and runtime polymorphism](#virtual-functions-and-runtime-polymorphism)
   - [override](#override)
 - [namespace](#namespace)
-- [Funciones libres en C++](#funciones-libres-en-c)
-- [Declaración forward](#declaraci%C3%B3n-forward)
-- [Clases abstractas y métodos virtuales](#clases-abstractas-y-m%C3%A9todos-virtuales)
+- [Free functions](#free-functions)
+- [Forward declaration](#forward-declaration)
+- [Abstract classes and virtual methods](#abstract-classes-and-virtual-methods)
 - [Interface (pure abstract class)](#interface-pure-abstract-class)
 - [Code patterns design](#code-patterns-design)
   - [Singleton](#singleton)
@@ -54,6 +57,22 @@ Each of them has a short description, the standard version since the concept exi
 - [Good practices](#good-practices)
   - [Don't do nested if when there is a unique aim](#dont-do-nested-if-when-there-is-a-unique-aim)
   - [Use std::chrono to measure time](#use-stdchrono-to-measure-time)
+
+# Ignore unused variable warning
+
+```cpp
+(void)variable;
+```
+
+# Standard predefined macros
+
+`__file__`: current source file.
+
+`__func__`: current function name.
+
+`__line__`: current line in source file.
+
+There are other non-standard macros like `__FUNCTION__`and `__PRETTY_FUNCTION__`.
 
 # explicit
 
@@ -92,6 +111,12 @@ type method(arguments, ...) const;
 [const member functions in geeksforgeeks](https://www.geeksforgeeks.org/const-member-functions-c)
 
 [const member functions in learncpp](https://www.learncpp.com/cpp-tutorial/810-const-class-objects-and-member-functions)
+
+# constexpr specifier
+
+Compile-time constants.
+
+[constexpr specifier in cppreference](https://en.cppreference.com/w/cpp/language/constexpr)
 
 # std::map
 
@@ -267,7 +292,7 @@ else
 }
 ```
 
-# Funciones virtuales y polimorfismo
+# Virtual functions and runtime polymorphism
 
 Si redefinimos una función heredada, pero se referencia el objeto con un puntero del padre, se usará el método más general, el de la base, aunque la tengamos redefinida en las derivadas.
 
@@ -295,18 +320,18 @@ Don't use `using` in `.h` header files to avoid problems.
 
 [cplusplus - avoiding "using namespace std" in header file](http://www.cplusplus.com/forum/beginner/25538)
 
-# Funciones libres en C++
+# Free functions
 
 Los métodos públicos que podrían funcionar igual de bien aprovechando otros métodos públicos podemos declararlos como funciones libres, fuera de la declaración de la clase. El namespace será quien nos acote las funciones en el ámbito de la clase. Aunque gracias a la característica ADL de C++ no necesitaremos indicarlo:
  namespace::función(objeto);
 
 [fluentcpp - The Interface Principle in C++](https://www.fluentcpp.com/2017/06/20/interface-principle-cpp)
 
-# Declaración forward
+# Forward declaration
 
 Se usa para poder referenciar una función o clase desde otra que se declara antes que la misma. Es una declaración (como en el .h).
 
-# Clases abstractas y métodos virtuales
+# Abstract classes and virtual methods
 
 Tienen algún método virtual puro. En ese momento, es imposible crear instancias de la clase directamente.
 Un método virtual normal obliga a las clases derivadas por herencia a reimplementarla, pero sigue existiendo una implementación en la clase base.
