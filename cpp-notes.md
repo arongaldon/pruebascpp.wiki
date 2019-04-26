@@ -52,6 +52,8 @@ Each of them has a short description, the standard version since the concept exi
   - [std::unordered_set and std::set](#stdunorderedset-and-stdset)
   - [std::unordered_map and std::map](#stdunorderedmap-and-stdmap)
 - [Nested classes](#nested-classes)
+- [Placement new](#placement-new)
+- [union](#union)
 - [Warnings and errors](#warnings-and-errors)
 - [std::variant](#stdvariant)
 - [Good practices](#good-practices)
@@ -411,6 +413,35 @@ Dynamic size, stored in the heap.
 
 A class declaration located inside the declaration of other class. In this way, we could hide a class that is not going to be used outside de container class. This is usually used with `struct`, `union` or `enum`.
 if the nested class has public access, we could use it from outside with a double accesor: ClaseA::ClaseB.
+
+# Placement new
+
+```cpp
+new(pointer to the preallocated memory) Class;
+```
+
+Create an object in a preallocated memory. We must call explicitly the destructor.
+
+[new in cppreference](https://en.cppreference.com/w/cpp/language/new)
+
+[Placement new in geeksforgeeks](https://www.geeksforgeeks.org/placement-new-operator-cpp/)
+
+# union
+
+```cpp
+union N
+{
+    variables declarations;
+}
+```
+
+Memory saving having several possible types using the same memory location. The biggest type size is reserved.
+
+This is more used in C, because in C++ we have OO alternatives.
+
+[union in cppreference](https://en.cppreference.com/w/cpp/language/union)
+
+[union in c at geeksforgeeks](https://www.geeksforgeeks.org/union-c/)
 
 # Warnings and errors
 
