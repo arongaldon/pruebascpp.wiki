@@ -300,9 +300,11 @@ This is **polymorphism**: with a generic pointer, we can call the defined method
 
 ## override
 
-Las funciones virtuales deben coincidir totalmente para hacerse efectivas. Para recibir un error cuando una función virtual no está redefiniendo a otra por este motivo, añadir en la declaración la palabra override.
-override final
-Si no queremos que nuestras derivadas redefinan más veces el método, añadir final.
+A virtual method is supposed to match exactly with the base method. If somethings is different, then the redefinition is silently not done. With `override` we explicitely expect the function to be redefined from base class.
+
+## override final
+
+With final, we avoid more redefinitions of the redefined function in derived methods from here.
 
 # namespace
 
