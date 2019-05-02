@@ -76,6 +76,12 @@ There are other non-standard macros like `__FUNCTION__`and `__PRETTY_FUNCTION__`
 
 # explicit
 
+```cpp
+explicit Constructor()
+{
+}
+```
+
 Avoids **implicit conversions** of arguments in a constructor or conversion function.
 
 _Keyword since C++11_
@@ -87,6 +93,10 @@ _Keyword since C++11_
 [explicit in learncpp](https://www.learncpp.com/cpp-tutorial/9-13-converting-constructors-explicit-and-delete)
 
 # mutable
+
+```cpp
+mutable type name;
+```
 
 Attribute that can be modified inside a **constant** method or object.
 
