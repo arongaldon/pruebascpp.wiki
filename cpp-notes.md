@@ -1,6 +1,4 @@
-This is a list of briefly described concepts from C++ language.
-
-Each of them has a short description, the standard version since the concept exists and some links to more detailed and accurate information.
+This is a list of briefly described concepts from C++ language. Each of them has a short description, the standard version since it is available and links to more detailed and accurate information.
 
 # Table of contents
 - [Table of contents](#table-of-contents)
@@ -296,11 +294,9 @@ else
 
 # Virtual functions and runtime polymorphism
 
-Si redefinimos una función heredada, pero se referencia el objeto con un puntero del padre, se usará el método más general, el de la base, aunque la tengamos redefinida en las derivadas.
+Having a pointer of the base class to point to a derived class object, even if methods are redefined, the ones defined in the base class are called instead. To call the redefined methods, we must declare them as virtual.
 
-Al declarar la función como virtual, se consigue que tanto con puntero de la base como con punteo de la derivada se use la versión más específica del método.
-
-Esto es el polimorfismo: podemos trabajar con punteros de clase base, pero gracias a virtual  la respuesta a una llamada (método con mismos parámetros) será diferente según la clase derivada efectiva del objeto.
+This is **polymorphism**: with a generic pointer, we can call the defined method in the derived class of the referenced object.
 
 ## override
 
