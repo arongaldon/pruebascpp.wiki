@@ -29,6 +29,7 @@ This is a list of briefly described concepts from C++ language. Each of them has
   - [Hierarchy navigation](#hierarchy-navigation)
 - [Virtual functions and runtime polymorphism](#virtual-functions-and-runtime-polymorphism)
   - [override](#override)
+  - [override final](#override-final)
 - [namespace](#namespace)
 - [Free functions](#free-functions)
 - [Forward declaration](#forward-declaration)
@@ -382,7 +383,7 @@ Mediante una clase de composición se puede encapsular un puntero de modo que al
 
 ## std::auto_ptr
 
-Es la forma más simple de smart pointer, pero está en desuso por sus riesgos.
+Simplest smart pointer. Deprecated and riskful.
 
 ## std:unique_ptr
 
