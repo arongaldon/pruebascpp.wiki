@@ -8,7 +8,6 @@ This is a list of briefly described concepts from C++ language. Each of them has
 - [mutable](#mutable)
 - [const member functions](#const-member-functions)
 - [constexpr specifier](#constexpr-specifier)
-- [std::map](#stdmap)
 - [Type alias, alias template](#type-alias-alias-template)
 - [asserts](#asserts)
   - [assert](#assert)
@@ -49,7 +48,8 @@ This is a list of briefly described concepts from C++ language. Each of them has
   - [std::array](#stdarray)
   - [std::vector](#stdvector)
   - [std::unordered_set and std::set](#stdunorderedset-and-stdset)
-  - [std::unordered_map and std::map](#stdunorderedmap-and-stdmap)
+  - [std::unordered_map](#stdunorderedmap)
+  - [std::map](#stdmap)
 - [Nested classes](#nested-classes)
 - [Placement new](#placement-new)
 - [union](#union)
@@ -128,13 +128,6 @@ type method(arguments, ...) const;
 Compile-time constants.
 
 [constexpr specifier in cppreference](https://en.cppreference.com/w/cpp/language/constexpr)
-
-# std::map
-
-Hash table. The member first returns the key, and second returns the value.
-With an iterator variable we can access to each of the elements:
-std::map<std::string, tipo>::iterator
-For example, maps can be used to store the content read from a XML file.
 
 # Type alias, alias template
 
@@ -426,7 +419,14 @@ Dynamic size, stored in the heap.
 
 ## std::unordered_set and std::set
 
-## std::unordered_map and std::map
+# std::map
+
+Hash table. The member first returns the key, and second returns the value.
+With an iterator variable we can access to each of the elements:
+std::map<std::string, tipo>::iterator
+For example, maps can be used to store the content read from a XML file.
+
+## std::unordered_map
 
 # Nested classes
 
