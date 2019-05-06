@@ -37,7 +37,7 @@ This is a list of briefly described concepts from C++ language. Each of them has
 - [Interface (pure abstract class)](#interface-pure-abstract-class)
 - [Code patterns design](#code-patterns-design)
   - [Singleton](#singleton)
-  - [Adapter or wrapper](#adapter-or-wrapper)
+  - [Adapter or legacy wrapper](#adapter-or-legacy-wrapper)
   - [Observer](#observer)
   - [Factory and Product Method, Virtual Constructor](#factory-and-product-method-virtual-constructor)
 - [Smart pointers](#smart-pointers)
@@ -364,11 +364,20 @@ A `public` `static` method returns the pointer to the unique object.
 
 All constructors are `private` to avoid the creation of additional instances.
 
-## Adapter or wrapper
+## Adapter or legacy wrapper
 
-Se usa una clase Adapter que hereda de un interfaz genérico. Dicha clase requiere en su constructor un puntero al objeto adaptee, de modo que modificamos y combinamos su comportamiento con la interfaz sin afectar a la clase de dicho objeto.
-De este modo, nuestras clases pueden funcionar con la consola TCL.
- 
+This allows modify the implementation of an interface to provide with a different behavior.
+
+```cpp
+class TheAdapter: public TheInterface, private TheLegacy
+{
+}
+```
+
+[adapter in geeksforgeeks](https://www.geeksforgeeks.org/adapter-pattern)
+
+[adapter in source making](https://sourcemaking.com/design_patterns/adapter)
+
 ## Observer
 
 When the subject object changes its state, it notifies to its observers.
