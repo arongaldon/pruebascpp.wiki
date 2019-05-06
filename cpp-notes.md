@@ -283,8 +283,9 @@ The `public` inheritance, which is the most used, only gives access to the `publ
 
 ### Virtual inheritance and the diamond case
 
-Si dos clases base heredan de una misma clase, se crearán dos instancias de dicha clase.
-Si queremos que sólo se cree una compartida por ambas, indicar virtual en la herencia de las clases intermedias. La derivada más específica será la encargada de llamar al constructor de la base común a sus bases. La llamada al constructor base desde las intermedias será ignorada cuando se use la derivada más específica.
+If one class inherits from other two that inherit from the same base class, two instances of that top class are created. If we need to share an only one for both paths to the top, declare the inheritance as **virtual**.
+
+La derivada más específica será la encargada de llamar al constructor de la base común a sus bases. La llamada al constructor base desde las intermedias será ignorada cuando se use la derivada más específica.
 
 ## Hierarchy navigation
 
