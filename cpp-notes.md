@@ -336,17 +336,42 @@ Los métodos públicos que podrían funcionar igual de bien aprovechando otros m
 
 Se usa para poder referenciar una función o clase desde otra que se declara antes que la misma. Es una declaración (como en el .h).
 
-# Abstract classes and virtual methods
+# Virtual methods
 
-Tienen algún método virtual puro. En ese momento, es imposible crear instancias de la clase directamente.
-Un método virtual normal obliga a las clases derivadas por herencia a reimplementarla, pero sigue existiendo una implementación en la clase base.
-Un método virtual puro (abstract function) no tiene implementación en la clase base. Sólo se puede usar en las derivadas. Se declara así:
-virtual tipo función() = 0;
+```cpp
+virtual type method()
+{
+    ...
+};
+```
+
+Method that can be optionally reimplemented in derived classes. That's why it has a default implementation in the base class.
+
+## Pure virtual methods
+
+```cpp
+virtual type method() = 0;
+```
+
+A virtual method without implementation. Reimplementing it in derived classes is mandatory.
+
+# Abstract classes
+
+```cpp
+class Name()
+{
+    ...
+    virtual method() = 0;
+    ...
+};
+```
+
+A class having at least one pure virtual method. It's not possible to create objects of abstract classes.
 
 # Interface (pure abstract class)
 
-An interface is a class without attributes (variable members) and with every method pure virtual (abstract method). There is a virtual destructor, but using {} instead of = 0 just in the case that a delete is applied on the interface, so the derived class destructor will be called.
-Derivated classes from the interface must declare every method. If a derivated class declares one of the methods as abstract again, the whole class will become abstract again.
+An interface is an abstract class without attributes (variable members) and with all methods pure virtual (abstract methods). There is a virtual destructor, but using "{};" instead of " = 0;" just in the case that a delete is applied on the interface, so the derived class destructor will be called.
+Derived classes from the interface must declare every method. If a derived class declares one of the methods as abstract, the whole class will become abstract again.
 
 # Code patterns design
 
