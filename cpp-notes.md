@@ -33,7 +33,7 @@ This is a list of briefly described concepts from C++ language. Each of them has
 - [Free functions](#free-functions)
 - [Forward declaration](#forward-declaration)
 - [Abstract classes and virtual methods](#abstract-classes-and-virtual-methods)
-- [Interface (pure abstract class)](#interface-pure-abstract-class)
+- [Interface](#interface)
 - [Code patterns design](#code-patterns-design)
   - [Singleton](#singleton)
   - [Adapter or legacy wrapper](#adapter-or-legacy-wrapper)
@@ -353,7 +353,7 @@ Method that can be optionally reimplemented in derived classes. That's why it ha
 virtual type method() = 0;
 ```
 
-A virtual method without implementation. Reimplementing it in derived classes is mandatory.
+A virtual method without implementation that forces having to implement it in non-abstract derived classes.
 
 # Abstract classes
 
@@ -368,10 +368,10 @@ class Name()
 
 A class having at least one pure virtual method. It's not possible to create objects of abstract classes.
 
-# Interface (pure abstract class)
+# Interface
 
 An interface is an abstract class without attributes (variable members) and with all methods pure virtual (abstract methods). There is a virtual destructor, but using "{};" instead of " = 0;" just in the case that a delete is applied on the interface, so the derived class destructor will be called.
-Derived classes from the interface must declare every method. If a derived class declares one of the methods as abstract, the whole class will become abstract again.
+Derived non-abstract classes must declare every method, or they would become abstract because don't implementing an inherited abstract method. If a derived class declares one of the methods as abstract, the whole class will become abstract again.
 
 # Code patterns design
 
