@@ -517,11 +517,11 @@ if (year % 4 == 0 &&
 ```
 ## Use std::chrono to measure time
 
-Before trying to improve the efficiency of a code, it's a good idea to do time measurements to confirm that everything works better after the change.
+Before trying to improve the efficiency of a code, it's a good idea to measure the duration to confirm the improvement.
 
 ```cpp
 auto tStart = std::chrono::high_resolution_clock::now();
 // code
 auto tFinish = std::chrono::high_resolution_clock::now();
-std::cout<<duration_cast<milliseconds>(tFinish - tStart).count()<<" ms."<<std::endl;
+std::cout<<std::chrono::duration_cast<std::chrono::milliseconds>(tFinish - tStart).count()<<" ms."<<std::endl;
 ```
