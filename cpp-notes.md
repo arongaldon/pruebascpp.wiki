@@ -410,7 +410,7 @@ A static method in a singleton class returns an object of a chosen type. The cla
  
 # Smart pointers
 
-Mediante una clase de composición se puede encapsular un puntero de modo que al finalizar el ámbito del objeto se llama al destructor automáticamente, donde se realizar el delete del puntero.
+Encapsulated pointer that is automatically deleted in the end of its scope.
 
 ## std::auto_ptr
 
@@ -418,11 +418,11 @@ Simplest smart pointer. Deprecated and riskful.
 
 ## std:unique_ptr
 
-Para gestionar un objeto que no será compartido con otras clases. Sólo se usa desde la clase que lo creó.
+Object not shared with other classes.
 
 ## std:shared_ptr
 
-Para gestionar un único objeto apuntado por diversos shared_ptr. Se mantiene un contador de dichos Smart pointers que apuntan al objeto en un momento dado.
+Manage an object pointed by several `shared_ptr`. Internally, there is a counter to know when is time to delete the object.
 
 # Containers
 
