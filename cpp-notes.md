@@ -225,14 +225,18 @@ Explicit casting checked at build time.
 _Keyword since C++11_
 
 ```cpp
-static_cast<```*```<type>```*```>(```*```<value>```*```)
+static_cast<type>(value)
 ```
+
 For example, we can use the assignment during a pointers declaration:
 ```cpp
-```*```<type>```*``` *<name> = static_pointer_cast<<type>>(<value>);
+type *name = static_pointer_cast<type>(value);
 ```
+
 [static_cast in learncpp](https://www.learncpp.com/cpp-tutorial/4-4a-explicit-type-conversion-casting)
+
 [static_cast in cppreference](https://en.cppreference.com/w/cpp/language/static_cast)
+
 [static_cast in geeksforgeeks](https://www.geeksforgeeks.org/static_cast-in-c-type-casting-operators)
 
 ## dynamic_cast
