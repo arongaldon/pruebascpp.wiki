@@ -331,8 +331,7 @@ Don't use `using` in `.h` header files to avoid problems.
 
 # Free functions
 
-Los métodos públicos que podrían funcionar igual de bien aprovechando otros métodos públicos podemos declararlos como funciones libres, fuera de la declaración de la clase. El namespace será quien nos acote las funciones en el ámbito de la clase. Aunque gracias a la característica ADL de C++ no necesitaremos indicarlo:
- namespace::función(objeto);
+Functions declared outside the class. Anyway, they can be organized with namespaces. Take into account that thanks to the ADL characteristic, the calls can ommit the namespace.
 
 [fluentcpp - The Interface Principle in C++](https://www.fluentcpp.com/2017/06/20/interface-principle-cpp)
 
