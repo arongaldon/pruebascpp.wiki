@@ -18,9 +18,9 @@ This is a list of briefly described concepts from C++ language. Each of them has
   - [Numeric conversion](#numeric-conversion)
   - [Arithmetic operations](#arithmetic-operations)
   - [C style casting](#c-style-casting)
-  - [static_cast and static_pointer_cast](#staticcast-and-staticpointercast)
-  - [dynamic_cast](#dynamiccast)
-  - [reinterpret_cast](#reinterpretcast)
+  - [static_cast and static_pointer_cast](#static_cast-and-static_pointer_cast)
+  - [dynamic_cast](#dynamic_cast)
+  - [reinterpret_cast](#reinterpret_cast)
 - [Inheritance](#inheritance)
   - [Access modifiers](#access-modifiers)
   - [Kinds of inheritance](#kinds-of-inheritance)
@@ -225,7 +225,7 @@ Explicit casting checked at build time.
 _Keyword since C++11_
 
 ```cpp
-static_cast<<type>>(<value>)
+static_cast<`*`<type>`*`>(`*`<value>`*`)
 ```
 For example, we can use the assignment during a pointers declaration:
 ```cpp
