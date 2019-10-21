@@ -1,7 +1,6 @@
-This is a list of briefly described concepts from C++ language. Each of them has a short description, the standard version since it is available and links to more detailed and accurate information.
+These are my brief notes about C++.
 
 # Table of contents
-- [Table of contents](#table-of-contents)
 - [Ignore unused variable warning](#ignore-unused-variable-warning)
 - [Standard predefined macros](#standard-predefined-macros)
 - [explicit](#explicit)
@@ -356,7 +355,7 @@ Method that can be optionally reimplemented in derived classes. That's why it ha
 virtual type method() = 0;
 ```
 
-A virtual method without implementation that forces having to implement it in non-abstract derived classes.
+Virtual method with no direct implementation. Non-abstract derived classes must implement it.
 
 # Abstract classes
 
