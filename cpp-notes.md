@@ -11,7 +11,7 @@ This is a list of briefly described concepts from C++ language. Each of them has
 - [Type alias, alias template](#type-alias-alias-template)
 - [asserts](#asserts)
   - [assert](#assert)
-  - [static_assert](#staticassert)
+  - [static_assert](#static_assert)
 - [Casting](#casting)
   - [Integral promotion (widen)](#integral-promotion-widen)
   - [Floating-point promotion](#floating-point-promotion)
@@ -150,12 +150,12 @@ This is useful for debugging and detecting errors in execution time.
 
 #ifndef NDEBUG
 
-assert(<cond> && “<obs>”);
+assert(<cond> && "<obs>");
 
 #endif
 ```
 When this is false and we are in debug mode, we will obtain:
-Assertion failed: <cond> && “<obs>”, <fich>.cpp, line <lin>
+Assertion failed: <cond> && "<obs>", <fich>.cpp, line <lin>
 
 ## static_assert
 
@@ -164,7 +164,7 @@ Compilation time check.
 _Keyword since C++11_
 
 ```cpp
-static_assert(<condition>, “<error message>”);
+static_assert(condition, "error message");
 ```
 
 [static_assert in cppreference](https://en.cppreference.com/w/cpp/language/static_assert)
