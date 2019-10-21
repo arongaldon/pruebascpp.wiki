@@ -337,7 +337,7 @@ A free Function is declared outside its class, but in the same namespace and wit
 
 # Forward declaration
 
-Se usa para poder referenciar una función o clase desde otra que se declara antes que la misma. Es una declaración (como en el .h).
+Declare a class or function before its real declaration. This solves cyclic dependencies.
 
 # Virtual methods
 
