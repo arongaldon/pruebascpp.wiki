@@ -331,7 +331,7 @@ Don't use `using` in `.h` header files to avoid problems.
 
 # Free functions
 
-Functions declared outside the class. Anyway, they can be organized with namespaces. Take into account that thanks to the ADL characteristic, the calls can ommit the namespace.
+A free Function is declared outside its class, but in the same namespace and with an object of the class as argument. Take into account that thanks to the ADL characteristic, the namespace can be ommited when calling the free function.
 
 [fluentcpp - The Interface Principle in C++](https://www.fluentcpp.com/2017/06/20/interface-principle-cpp)
 
