@@ -57,8 +57,8 @@ These are my brief notes about C++.
 - [Good practices](#good-practices)
   - [Don't do nested if when there is a unique aim](#dont-do-nested-if-when-there-is-a-unique-aim)
   - [Use std::chrono to measure time](#use-stdchrono-to-measure-time)
-  - [Don't use const with by-value arguments](dont-use-const-with-by-value-arguments)
-  - [When by-value and when by-reference](When-by-value-and-when-by-reference)
+  - [Don't use const with by-value arguments](#dont-use-const-with-by-value-arguments)
+  - [When by-value and when by-reference](#when-by-value-and-when-by-reference)
 
 # Ignore unused variable warning
 
