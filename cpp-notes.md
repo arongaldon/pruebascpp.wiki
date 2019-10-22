@@ -527,3 +527,6 @@ auto tStart = std::chrono::high_resolution_clock::now();
 auto tFinish = std::chrono::high_resolution_clock::now();
 std::cout<<std::chrono::duration_cast<std::chrono::milliseconds>(tFinish - tStart).count()<<" ms."<<std::endl;
 ```
+## Don't use const with by-value arguments
+
+This improves the abstraction: to hide implementation details.
