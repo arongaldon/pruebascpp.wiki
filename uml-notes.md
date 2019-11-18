@@ -8,7 +8,7 @@ A pointer to ClassB object is declared as attribute in ClassA, but the object is
 
 Class B
 {
-}
+};
 
 Class A
 {
@@ -19,7 +19,7 @@ public:
 
 private:
     B *b_;
-}
+};
 
 ```
 
@@ -33,7 +33,7 @@ A pointer to ClassB object is declared as attribute in ClassA, and it is created
 
 Class B
 {
-}
+};
 
 Class A
 {
@@ -50,7 +50,7 @@ public:
 
 private:
     B *b_;
-}
+};
 
 ```
 
@@ -64,7 +64,7 @@ ClassB object is declared as attribute in ClassA.
 
 Class B
 {
-}
+};
 
 Class A
 {
@@ -75,6 +75,6 @@ public:
 
 private:
     B b_;
-}
+};
 
 ```
