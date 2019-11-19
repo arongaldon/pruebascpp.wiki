@@ -219,6 +219,12 @@ Explicit casting using parentheses `(` `)`.
 
 This is not checked at compile time, so it is better not to use it.
 
+## const_cast
+
+Remove `const` from a variable.
+
+[const_cast in geeksforgeeks](https://www.geeksforgeeks.org/const_cast-in-c-type-casting-operators)
+
 ## static_cast and static_pointer_cast
 
 Explicit casting checked at build time.
