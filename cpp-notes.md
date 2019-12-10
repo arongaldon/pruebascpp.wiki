@@ -1,7 +1,7 @@
 These are my brief notes about C++.
 
 # Table of contents
-- [Ignore unused variable warning](#ignore-unused-variable-warning)
+- [void](#void)
 - [Standard predefined macros](#standard-predefined-macros)
 - [explicit](#explicit)
 - [mutable](#mutable)
@@ -60,11 +60,15 @@ These are my brief notes about C++.
   - [Don't use const with by-value arguments](#dont-use-const-with-by-value-arguments)
   - [When by-value and when by-reference](#when-by-value-and-when-by-reference)
 
-# Ignore unused variable warning
+# void
+
+Can be used to ignore unused variable warning:
 
 ```cpp
 (void)variable;
 ```
+
+[void in cpp-tutorial](https://www.learncpp.com/cpp-tutorial/void/)
 
 # Standard predefined macros
 
