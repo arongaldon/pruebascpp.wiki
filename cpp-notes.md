@@ -122,7 +122,7 @@ _Keyword_
 
 # const member functions
 
-Any attribute will allow its modification, except `mutable` ones.
+Any attribute won't allow its modification, except `mutable` ones.
 
 ```cpp
 type method(arguments, ...) const;
