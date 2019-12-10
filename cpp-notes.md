@@ -76,6 +76,12 @@ These are my brief notes about C++.
 
 There are other non-standard macros like `__FUNCTION__`and `__PRETTY_FUNCTION__`.
 
+[Predefined macros in cppreference](https://en.cppreference.com/w/cpp/preprocessor/replace#Predefined_macros)
+
+[Predefined macros in Microsoft](https://docs.microsoft.com/en-us/cpp/preprocessor/predefined-macros?view=vs-2019)
+
+[Predefined macros in riptutorial](https://riptutorial.com/cplusplus/example/4867/predefined-macros)
+
 # explicit
 
 ```cpp
