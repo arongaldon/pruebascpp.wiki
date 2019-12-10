@@ -68,7 +68,7 @@ Can be used to ignore unused variable warning:
 (void)variable;
 ```
 
-[void in cpp-tutorial](https://www.learncpp.com/cpp-tutorial/void/)
+[void in learncpp](https://www.learncpp.com/cpp-tutorial/void/)
 
 # Standard predefined macros
 
