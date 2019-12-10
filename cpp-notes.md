@@ -70,9 +70,9 @@ These are my brief notes about C++.
 
 Predefined function-local variables:
 
-* `__file__`: current source file (based on macro __FILE__).
-* `__func__`: current function name (based on macro __FUNC__).
-* `__line__`: current line in source file (based on macro __LINE__).
+* `__file__`: current source file (based on macro `__FILE__`).
+* `__func__`: current function name (based on macro `__FUNC__`).
+* `__line__`: current line in source file (based on macro `__LINE__`).
 
 There are other non-standard macros like `__FUNCTION__`and `__PRETTY_FUNCTION__`.
 
