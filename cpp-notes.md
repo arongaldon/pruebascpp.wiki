@@ -301,6 +301,8 @@ If one class inherits from other two that inherit from the same base class, two 
 
 The most specific derived will be responsible of calling the most generic constructor. The intermediate will not call it again.
 
+[Multiple inheritance in geeksforgeeks](https://www.geeksforgeeks.org/multiple-inheritance-in-c/)
+
 ## Hierarchy navigation
 
 *Is Base a kind of a concrete Derived?*
