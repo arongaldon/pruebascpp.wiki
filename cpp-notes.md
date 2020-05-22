@@ -89,12 +89,14 @@ There are other non-standard macros like `__FUNCTION__`and `__PRETTY_FUNCTION__`
 # explicit
 
 ```cpp
-explicit Constructor()
+explicit Constructor(type1 arg1 [, args with default values])
 {
 }
 ```
 
-Avoids **implicit conversions** of arguments in a constructor or conversion function.
+Constructors and named conversion functions work like **implicit conversors** when having a single argument. Then the object variable can be initialized directly with the argument value.
+
+With `explicit`, the conversion must be solved in the call.
 
 _Keyword since C++11_
 
