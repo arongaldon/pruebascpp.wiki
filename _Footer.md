@@ -1,3 +1,3 @@
 **Aron Galdon Gines**
 
-_Professional Software Consultant_
+_Senior Software Engineer_
