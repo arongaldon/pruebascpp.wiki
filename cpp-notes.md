@@ -97,8 +97,6 @@ Constructors and named conversion functions work like **implicit conversors** wh
 
 With `explicit`, the conversion must be solved in the call.
 
-_Keyword since C++11_
-
 [explicit in cppreference](https://en.cppreference.com/w/cpp/language/explicit)
 
 [explicit en geeksforgeeks](https://www.geeksforgeeks.org/g-fact-93)
@@ -143,8 +141,8 @@ Compile-time constants.
 
 # Type alias, alias template
 
-As always, typedef is available to create types.
-From C++11, alias exists. It allows templates and in some cases, simplifies the code.
+As always, `typedef` is available to create types.
+`alias` is better because templates are allowed and the code can be simpler.
 
 [type alias in cppreference](https://en.cppreference.com/w/cpp/language/type_alias)
 
@@ -172,8 +170,6 @@ Assertion failed: <cond> && "<obs>", <fich>.cpp, line <lin>
 ## static_assert
 
 Compilation time check.
-
-_Keyword since C++11_
 
 ```cpp
 static_assert(condition, "error message");
@@ -239,8 +235,6 @@ Remove `const` from a variable.
 ## static_cast and static_pointer_cast
 
 Explicit casting checked at build time.
-
-_Keyword since C++11_
 
 ```cpp
 static_cast<type>(value)
