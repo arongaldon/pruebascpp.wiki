@@ -39,23 +39,23 @@ These are my brief notes about C++.
   - [Observer](#observer)
   - [Factory and Product Method, Virtual Constructor](#factory-and-product-method-virtual-constructor)
 - [Smart pointers](#smart-pointers)
-  - [std:unique_ptr](#stduniqueptr)
-  - [std:shared_ptr](#stdsharedptr)
+  - [unique_ptr](#uniqueptr)
+  - [shared_ptr](#sharedptr)
 - [Containers](#containers)
   - [Built-in array](#built-in-array)
-  - [std::array](#stdarray)
-  - [std::vector](#stdvector)
-  - [std::unordered_set and std::set](#stdunorderedset-and-stdset)
-  - [std::map](#stdmap)
-  - [std::unordered_map](#stdunordered-map)
+  - [array](#array)
+  - [vector](#vector)
+  - [unordered_set and set](#unorderedset-and-set)
+  - [map](#map)
+  - [unordered_map](#unordered-map)
 - [Nested classes](#nested-classes)
 - [Placement new](#placement-new)
 - [union](#union)
 - [Warnings and errors](#warnings-and-errors)
-- [std::variant](#stdvariant)
+- [variant](#variant)
 - [Good practices](#good-practices)
   - [Don't do nested if when there is a unique aim](#dont-do-nested-if-when-there-is-a-unique-aim)
-  - [Use std::chrono to measure time](#use-stdchrono-to-measure-time)
+  - [Use chrono to measure time](#use-chrono-to-measure-time)
   - [Don't use const with by-value arguments](#dont-use-const-with-by-value-arguments)
   - [When by-value and when by-reference](#when-by-value-and-when-by-reference)
 
@@ -432,13 +432,13 @@ A static method in a singleton class returns an object of a chosen type. The cla
 
 Encapsulated pointer that is automatically deleted in the end of its scope.
 
-## std:unique_ptr
+## unique_ptr
 
 Object not shared with other classes.
 
 Old auto_ptr was already removed.
 
-## std:shared_ptr
+## shared_ptr
 
 Manage an object pointed by several `shared_ptr`. Internally, there is a counter to know when is time to delete the object.
 
@@ -452,27 +452,27 @@ Fixed size, stored in the stack.
 type name[size];
 ```
 
-## std::array
+## array
 
 Fixed size, stored in the stack. It can be directly copied and avoids pointer problems that can occur with a built-in array.
 
 ```cpp
 std::array<type, size> name;
 ```
-## std::vector
+## vector
 
 Dynamic size, stored in the heap.
 
-## std::unordered_set and std::set
+## unordered_set and set
 
-# std::map
+# map
 
 Hash table. The member first returns the key, and second returns the value.
 With an iterator variable we can access to each of the elements:
 std::map<std::string, tipo>::iterator
 For example, maps can be used to store the content read from a XML file.
 
-## std::unordered_map
+## unordered_map
 
 # Nested classes
 
@@ -512,7 +512,7 @@ This is more used in C, because in C++ we have OO alternatives.
 
 * _member_ will be initialized after: the initialization in the constructor should follow the same order as the declaration of members in the class.
 
-# std::variant
+# variant
 
 class template to make a type safe union.
 
@@ -536,7 +536,7 @@ Because there is only one interesting path to reach or not, avoid having purpose
 if (year % 4 == 0 &&
    (year % 100 != 0 || year % 400 == 0))
 ```
-## Use std::chrono to measure time
+## Use chrono to measure time
 
 Before trying to improve the efficiency of a code, it's a good idea to measure the duration to confirm the improvement.
 
