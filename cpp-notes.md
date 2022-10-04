@@ -39,7 +39,6 @@ These are my brief notes about C++.
   - [Observer](#observer)
   - [Factory and Product Method, Virtual Constructor](#factory-and-product-method-virtual-constructor)
 - [Smart pointers](#smart-pointers)
-  - [std::auto_ptr](#stdautoptr)
   - [std:unique_ptr](#stduniqueptr)
   - [std:shared_ptr](#stdsharedptr)
 - [Containers](#containers)
@@ -433,13 +432,11 @@ A static method in a singleton class returns an object of a chosen type. The cla
 
 Encapsulated pointer that is automatically deleted in the end of its scope.
 
-## std::auto_ptr
-
-Simplest smart pointer. Deprecated and riskful.
-
 ## std:unique_ptr
 
 Object not shared with other classes.
+
+Old auto_ptr was already removed.
 
 ## std:shared_ptr
 
