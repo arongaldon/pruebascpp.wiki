@@ -1,4 +1,4 @@
-These are my brief notes about C++.
+My notes about C++17.
 
 # Table of contents
 - [void](#void)
