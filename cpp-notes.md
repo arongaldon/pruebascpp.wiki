@@ -510,8 +510,6 @@ This is more used in C, because in C++ we have OO alternatives.
 
 class template to make a type safe union.
 
-_In the std library since C++17_
-
 [variant in cppreference](https://en.cppreference.com/w/cpp/utility/variant)
 
 [variant in Bartek's coding blog](https://www.bfilipek.com/2018/06/variant.html)
