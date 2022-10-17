@@ -135,9 +135,15 @@ type method(arguments, ...) const;
 
 # constexpr specifier
 
-Compile-time constants.
+Compile-time constants. It implies `inline`.
 
 [constexpr specifier in cppreference](https://en.cppreference.com/w/cpp/language/constexpr)
+
+# inline
+
+Expand a variable or function contents in order to optimize.
+
+[C++ - Inline Variables and Functions](https://pabloariasal.github.io/2019/02/28/cpp-inlining/)
 
 # Type alias, alias template
 
