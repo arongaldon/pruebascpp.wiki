@@ -484,7 +484,7 @@ if the nested class has public access, we could use it from outside with a doubl
 
 ```cpp
 pointerVariable = preallocated memory
-new(pointerVariable) constructor(arguments);
+new(pointerVariable) Constructor(arguments);
 ```
 
 Create an object in a preallocated memory in the stack. We must call explicitly the destructor.
