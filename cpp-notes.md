@@ -7,6 +7,7 @@ My notes about C++17.
 - [mutable](#mutable)
 - [const member functions](#const-member-functions)
 - [constexpr specifier](#constexpr-specifier)
+- [inline](#inline)
 - [Type alias, alias template](#type-alias-alias-template)
 - [asserts](#asserts)
   - [assert](#assert)
